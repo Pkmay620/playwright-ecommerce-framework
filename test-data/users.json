@@ -1,0 +1,15 @@
+{
+  "searchProduct": "Blue Top",
+  "userDetails": {
+    "title": "Mr",
+    "firstname": "Arjun",
+    "lastname": "Kumar",
+    "company": "TechCorp",
+    "address1": "123 Anna Salai",
+    "country": "India",
+    "zipcode": "600001",
+    "state": "Tamil Nadu",
+    "city": "Chennai",
+    "mobile_number": "9876543210"
+  }
+}
